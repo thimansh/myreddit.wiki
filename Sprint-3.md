@@ -1,6 +1,3 @@
-# Sprint 3
-### elements
-
 #  Front End
 ## SubReddit Pages using category filters
 ## Navigation Bar
