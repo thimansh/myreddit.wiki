@@ -158,9 +158,4 @@
 
 
 
-## Get Posts By ID 
-### Sample Request
-### Sample Response
-
-
 
