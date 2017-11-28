@@ -101,7 +101,7 @@
 ### POST Request
 ### URL: localhost:3000/upVote
 ### Sample Response
-### The number of votes, increases by 1 when a user upvotes a post.
+#### The number of votes, increases by 1 when a user upvotes a post.
 { _id: 5a1d813164ac343af8edf17d,
     title: 'Distributed Operating Systems ',
     text: 'University of Florida',
@@ -115,7 +115,7 @@
 ### POST Request
 ### URL: localhost:3000/downVote
 ### Sample Response
-### The number of votes, decreases by 1 when a user downvotes a post.
+#### The number of votes, decreases by 1 when a user downvotes a post.
  { _id: 5a1d843ecc5d9521fc0be0bb,
     title: 'prachi',
     text: 'prakash',
@@ -128,7 +128,7 @@
 ### POST Request
 ### URL: localhost:3000/insertComment
 ### Sample Response
-### Comments for the post are inserted using the post ID.
+#### Comments for the post are inserted using the post ID.
  { _id: '',
         postid: '5a1d843ecc5d9521fc0be0bb',
         user_name: 'prachi',
@@ -138,7 +138,7 @@
 ### GET Request
 ### URL: localhost:3000/getComments
 ### Sample Response
-### Gets all the comments postes till now for the post.
+#### Gets all the comments posts till now for the post.
 [{
     "_id" : ObjectId("5a1d86e1cc5d9521fc0be0bf"),
     "postid" : "5a1d843ecc5d9521fc0be0bb",
