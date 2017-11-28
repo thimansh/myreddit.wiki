@@ -12,14 +12,7 @@
 
 404 - Resource Not Found
 
-## Login
-### Sample Request
-### Sample Response
 
-
-## Register
-### Sample Request
-### Sample Response
 
 ## Insert Post
 
