@@ -61,7 +61,7 @@
 ## Delete Posts
 
 ### Sample Response
-One post has been deleted
+#### One post has been deleted
 
 [{ _id: 5a1d813164ac343af8edf17d,
     title: 'Distributed Operating Systems ',
@@ -76,14 +76,14 @@ One post has been deleted
     text: 'prakash',
     subreddit: 'desai',
     imageurl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbpgzDZOskeIPfXiv8KmT9rHbhvtQk8ce0PKv2QLBEVDt_N--cQA',
-    votes: 0,
+    votes: 5,
     __v: 0 } ]
 
 ## Get Posts from subreddit 
 
 ### Sample Response
 
-The post of the subreddit 'Random' is posted
+#### The post of the subreddit 'Random' is posted
 
 {
     "_id" : ObjectId("5a00b74404caf74481f43d84"),
@@ -96,24 +96,66 @@ The post of the subreddit 'Random' is posted
 
 
 ## UpVote Posts
-### Sample Request
+
 ### Sample Response
+
+{ _id: 5a1d813164ac343af8edf17d,
+    title: 'Distributed Operating Systems ',
+    text: 'University of Florida',
+    subreddit: 'CISE Department has this course.',
+    imageurl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ntCD1p2q9SoURJRnpI5_bRdGjzDH5h6gf2APLSaGSNf6XZGF3g',
+    votes: 1,
+    __v: 0 }
 
 
 ## DownVote Posts
-### Sample Request
+
+### Sample Response
+ { _id: 5a1d843ecc5d9521fc0be0bb,
+    title: 'prachi',
+    text: 'prakash',
+    subreddit: 'desai',
+    imageurl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbpgzDZOskeIPfXiv8KmT9rHbhvtQk8ce0PKv2QLBEVDt_N--cQA',
+    votes: 4,
+    __v: 0 }
+
+## Insert Comments 
+
 ### Sample Response
 
+ { _id: '',
+        postid: '5a1d843ecc5d9521fc0be0bb',
+        user_name: 'prachi',
+        comment: 'Prachi is working with Himanshu and Akshay ' }
 
 ## Get Comments for Posts
 
-
 ### Sample Response
 
+[{
+    "_id" : ObjectId("5a1d86e1cc5d9521fc0be0bf"),
+    "postid" : "5a1d843ecc5d9521fc0be0bb",
+    "user_name" : "prachi",
+    "comment" : "Prachi is working with himanshu and akshay ",
+    "__v" : 0
+},
 
-## Insert Comments 
-### Sample Request
-### Sample Response
+{
+    "_id" : ObjectId("5a1d86c8cc5d9521fc0be0bc"),
+    "postid" : "5a1d843ecc5d9521fc0be0bb",
+    "user_name" : "prachi",
+    "comment" : "This is prachi ",
+    "__v" : 0
+},
+
+{
+    "_id" : ObjectId("5a1d86d0cc5d9521fc0be0bd"),
+    "postid" : "5a1d843ecc5d9521fc0be0bb",
+    "user_name" : "prachi",
+    "comment" : "More to Prachi",
+    "__v" : 0
+}]
+
 
 
 ## Get Posts By ID 
