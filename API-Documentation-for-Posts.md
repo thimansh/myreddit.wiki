@@ -35,7 +35,43 @@
 ## Get Posts
 ### Sample Request
 ### Sample Response
+
 ## Delete Posts
 ### Sample Request
 ### Sample Response
+
+## Delete Posts
+### Sample Request
+### Sample Response
+
+## Get Posts from subreddit 
+### Sample Request
+### Sample Response
+
+
+## UpVote Posts
+### Sample Request
+### Sample Response
+
+
+## DownVote Posts
+### Sample Request
+### Sample Response
+
+
+## Get Comments for Posts
+### Sample Request
+### Sample Response
+
+
+## Insert Comments 
+### Sample Request
+### Sample Response
+
+
+## Get Posts By ID 
+### Sample Request
+### Sample Response
+
+
 
