@@ -62,10 +62,6 @@
 ### Sample Request
 ### Sample Response
 
-## Delete Posts
-### Sample Request
-### Sample Response
-
 ## Get Posts from subreddit 
 ### Sample Request
 ### Sample Response
@@ -82,8 +78,19 @@
 
 
 ## Get Comments for Posts
-### Sample Request
+
+
 ### Sample Response
+The post of the subreddit 'Random' is posted
+
+{
+    "_id" : ObjectId("5a00b74404caf74481f43d84"),
+    "user_name" : "PPD",
+    "title" : "Prachi",
+    "text" : "Prakash",
+    "total_votes" : 6,
+    "subreddit_cat" : "Random"
+}
 
 
 ## Insert Comments 
