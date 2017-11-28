@@ -10,8 +10,8 @@
 ### URL: localhost:3000/register
 
 ### Sample Response
-#### If the user is not available in the database, Sign Up options is used to register. The user name, password and the email address is asked to input into the database.
-
+#### If the user is not available in the database, Sign Up options is used to register. The user name, password and the email address is asked to input into the database. Passwords are stored hashed for security purpose
+ 
 [{
     "_id" : ObjectId("5a1cbae0434bfb25b445bd60"),
     "username" : "prachi",
