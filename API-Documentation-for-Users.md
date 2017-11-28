@@ -32,6 +32,6 @@
     "_id" : ObjectId("5a1d9852cc5d9521fc0be0c1"),
     "username" : "himanshu",
     "password" : "$2a$10$qW/XLidDqTUuuzsOetjOSOLTeoP6WE5bQW9wU9lSMwqA7VBELpK9W",
-    "email" : "himanshu123go@gmail.com",
+    "email" : "thimansh@ufl.edu",
     "__v" : 0
 }]
