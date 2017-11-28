@@ -15,7 +15,8 @@
 
 
 ## Insert Post
-
+### POST Request
+### URL: localhost:3000/insertPost
 ### Sample Request
 {  "title" : "prachi",
     "text" : "do",
@@ -33,6 +34,8 @@
 }
 
 ## Get Posts
+### GET Request
+### URL: localhost:3000/getPosts
 ### Sample Response
  [{ _id: 5a1d813164ac343af8edf17d,
     title: 'Distributed Operating Systems ',
@@ -59,7 +62,8 @@
     __v: 0 } ]
 
 ## Delete Posts
-
+### DELETE Request
+### URL:localhost:3000/deletePost
 ### Sample Response
 #### One post has been deleted
 
@@ -80,7 +84,8 @@
     __v: 0 } ]
 
 ## Get Posts from subreddit 
-
+### GET Request
+### URL: localhost:3000/getPostssub
 ### Sample Response
 
 #### The post of the subreddit 'Random' is posted
@@ -96,7 +101,8 @@
 
 
 ## UpVote Posts
-
+### POST Request
+### URL: localhost:3000/upVote
 ### Sample Response
 
 { _id: 5a1d813164ac343af8edf17d,
@@ -109,7 +115,8 @@
 
 
 ## DownVote Posts
-
+### POST Request
+### URL: localhost:3000/downVote
 ### Sample Response
  { _id: 5a1d843ecc5d9521fc0be0bb,
     title: 'prachi',
@@ -120,7 +127,8 @@
     __v: 0 }
 
 ## Insert Comments 
-
+### POST Request
+### URL: localhost:3000/insertComment
 ### Sample Response
 
  { _id: '',
@@ -129,7 +137,8 @@
         comment: 'Prachi is working with Himanshu and Akshay ' }
 
 ## Get Comments for Posts
-
+### GET Request
+### URL: localhost:3000/getComments
 ### Sample Response
 
 [{
